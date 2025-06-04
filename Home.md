@@ -12,11 +12,12 @@
 <table style="width:100%; border-collapse: collapse;">
   <tr>
     <td align="center" valign="center" style="padding: 5px;">
-      <img src="picture_of_team_member" width="200" height="250" style="object-fit: cover;">
+     ![Professional Headshot](https://github.com/user-attachments/assets/24d1c266-b402-4168-9e1f-b8603e1e6f5e)
       <br />Eric Lantz<br>(<a href="mailto:el60794n@pace.edu">el60794n@pace.edu </a>)<br />Role<br>
     </td> 
     <td align="center" valign="center" style="padding: 5px;">
-      <img src="Anika_head_shot.png" width="200" height="250" style="object-fit: cover;">
+
+      <img src="" width="200" height="250" style="object-fit: cover;">
       <br />Anika Bushra<br>(<a href="mailto:ab45375n@pace.edu">ab45375n@pace.edu</a>)<br />Role<br>
     </td>
     <td align="center" valign="center" style="padding: 5px;">
