@@ -16,7 +16,7 @@
       <br />Eric Lantz<br>(<a href="mailto:el60794n@pace.edu">el60794n@pace.edu </a>)<br />Role<br>
     </td> 
     <td align="center" valign="center" style="padding: 5px;">
-      <img src="https://github.com/htmw/2025Su-NY4/blob/main/Anika_head_shot.png?raw=true" width="200" height="150" style="object-fit: cover;">
+      <img src="https://github.com/htmw/2025Su-NY4/blob/main/Headshots/Anika_head_shot.png?raw=true" width="200" height="150" style="object-fit: cover;">
       <br />Anika Bushra<br>(<a href="mailto:ab45375n@pace.edu">ab45375n@pace.edu</a>)<br />Role<br>
     </td>
     <td align="center" valign="center" style="padding: 5px;">
