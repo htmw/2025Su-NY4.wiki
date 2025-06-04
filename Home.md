@@ -12,7 +12,7 @@
 <table style="width:100%; border-collapse: collapse;">
   <tr>
     <td align="center" valign="center" style="padding: 5px;">
-      <img src="picture_of_team_member" width="200" height="250" style="object-fit: cover;">
+      <img src="https://github.com/htmw/2025Su-NY4/blob/main/Headshots/Erics_Professional_Headshot.png?raw=true" width="200" height="250" style="object-fit: cover;">
       <br />Eric Lantz<br>(<a href="mailto:el60794n@pace.edu">el60794n@pace.edu </a>)<br />Role<br>
     </td> 
     <td align="center" valign="center" style="padding: 5px;">
