@@ -1,4 +1,4 @@
-# NY4 Wiki - Pace University Capstone Project
+# ResuMind Wiki - Pace University Capstone Project
 
 # Project Description
 
