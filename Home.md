@@ -11,7 +11,7 @@ that require manual filtering, ResuMind offers a tailored experience by
 highlighting key details, comparison of strong skills versus areas of
 improvement, and ways to enhance your resume. ​
 
-* Benefits include:​
+Benefits include:​
 
 * Reduced job search time​
 
