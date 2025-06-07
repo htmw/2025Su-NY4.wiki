@@ -279,7 +279,7 @@ Description of application function
     </td>
     <td align="center" valign="center" style="padding: 5px;">
       <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/Personas/gamer.png" width="200" height="250" style="object-fit: cover;">
-      <br />Persona 3<br><a href="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/UserPersonas/TheGamerPersona.pdf">3. The Gamer Persona as PDF </a><br />
+      <br />Persona 3<br><a href="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/UserPersonas/TheGamerPersona.pdf">3. The Mother with a Job Gap Persona</a><br />
       <br>
     </td>
   </tr>
