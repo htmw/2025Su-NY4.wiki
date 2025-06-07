@@ -268,17 +268,17 @@ Description of application function
 <table style="width:100%; border-collapse: collapse;">
   <tr>
     <td align="center" valign="center" style="padding: 5px;">
-      <img src="https://github.com/htmw/2025Su-NY4/blob/main/Persona-Images/Lisa-Burns-Image.png" width="200" height="250" style="object-fit: cover;">
+      <img src="https://github.com/htmw/2025Su-NY4/blob/main/Persona-Images/Lisa-Burns-Image.png" width="250" height="250" style="object-fit: cover;">
       <br />Persona 1<br><a href="https://github.com/htmw/2025Su-NY4/blob/main/Persona-pdfs/Lisa-Burns-Persona.pdf">1. The Passively Looking, Entry Level Persona as PDF </a><br />
       <br>
     </td> 
     <td align="center" valign="center" style="padding: 5px;">
-      <img src="https://github.com/htmw/2025Su-NY4/blob/main/Persona-Images/John-Lang-Image.png" width="200" height="250" style="object-fit: cover;">
+      <img src="https://github.com/htmw/2025Su-NY4/blob/main/Persona-Images/John-Lang-Image.png" width="250" height="250" style="object-fit: cover;">
       <br />Persona 2<br><a href="https://github.com/htmw/2025Su-NY4/blob/main/Persona-pdfs/John-Lang-Persona.pdf">2. The Laid-Off Executive Persona as PDF</a><br />
       <br>
     </td>
     <td align="center" valign="center" style="padding: 5px;">
-      <img src="https://github.com/htmw/2025Su-NY4/blob/main/Persona-Images/Maria-Smith-Image.png" width="200" height="250" style="object-fit: cover;">
+      <img src="https://github.com/htmw/2025Su-NY4/blob/main/Persona-Images/Maria-Smith-Image.png" width="250" height="250" style="object-fit: cover;">
       <br />Persona 3<br><a href="https://github.com/htmw/2025Su-NY4/blob/main/Persona-pdfs/Maria-Smith-Persona.pdf">3. The Mother with a Job Gap Persona as PDF</a><br />
       <br>
     </td>
