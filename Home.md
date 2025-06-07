@@ -269,17 +269,17 @@ Description of application function
   <tr>
     <td align="center" valign="center" style="padding: 5px;">
       <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/Personas/reader.png" width="200" height="250" style="object-fit: cover;">
-      <br />Persona 1<br><a href="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/UserPersonas/TheReaderPersona.pdf">1. The Reader Persona as PDF </a><br />
+      <br />Persona 1<br><a href="https://github.com/htmw/2025Su-NY4/blob/main/Persona-pdfs/Lisa-Burns-Persona.pdf">1. The Passively Looking, Entry Level Persona as PDF </a><br />
       <br>
     </td> 
     <td align="center" valign="center" style="padding: 5px;">
       <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/Personas/novelist.png" width="200" height="250" style="object-fit: cover;">
-      <br />Persona 2<br><a href="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/UserPersonas/TheNovelistPersona.pdf">2. The Novelist Persona as PDF </a><br />
+      <br />Persona 2<br><a href="https://github.com/htmw/2025Su-NY4/blob/main/Persona-pdfs/John-Lang-Persona.pdf">2. The Laid-Off Executive Persona as PDF</a><br />
       <br>
     </td>
     <td align="center" valign="center" style="padding: 5px;">
       <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/Personas/gamer.png" width="200" height="250" style="object-fit: cover;">
-      <br />Persona 3<br><a href="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/UserPersonas/TheGamerPersona.pdf">3. The Mother with a Job Gap Persona</a><br />
+      <br />Persona 3<br><a href="https://github.com/htmw/2025Su-NY4/blob/main/Persona-pdfs/Maria-Smith-Persona.pdf">3. The Mother with a Job Gap Persona as PDF</a><br />
       <br>
     </td>
   </tr>
