@@ -21,7 +21,7 @@ Benefits include:​
 
 * Interview prep
 
-[Project Description as PDF](https://github.com/htmw/2025Su-NY4/blob/b5321b54d4128cb0c824b3acaad5cc73fb394d42/Project%20Description/Project_Description.docx.pdf) | <a id="raw-url" href="https://github.com/htmw/2025Su-NY4/blob/b5321b54d4128cb0c824b3acaad5cc73fb394d42/Project%20Description/Project_Description.docx">Download Project Description as Word Document</a>
+[Project Description as PDF](https://github.com/htmw/2025Su-NY4/blob/6d2877681f399eefec09d8b69808159623e706ca/Project%20Description/Project_Description.pdf) | <a id="raw-url" href="https://github.com/htmw/2025Su-NY4/blob/b5321b54d4128cb0c824b3acaad5cc73fb394d42/Project%20Description/Project_Description.docx">Download Project Description as Word Document</a>
 
 <!-- <img src="image_file" width="650" height="350"> -->
 
