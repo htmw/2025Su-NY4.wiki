@@ -44,7 +44,7 @@ Benefits include:​
     </td>
     <td align="center" valign="center" style="padding: 5px;">
       <img src="picture_of_team_member" width="200" height="250" style="object-fit: cover;">
-      <br />Joseph<br>(<a href="mailto:joeemail@pace.edu">joe email</a>)<br />Backend/Database Management<br>
+      <br />Joseph Indriolo<br>(<a href="mailto:ji66549p@pace.edu">ji66549p@pace.edu</a>)<br />Backend/Database Management<br>
     </td>
   </tr>
   <tr>
