@@ -39,8 +39,8 @@ Benefits include:​
       <br />Anika Bushra<br>(<a href="mailto:ab45375n@pace.edu">ab45375n@pace.edu</a>)<br />Frontend<br>
     </td>
     <td align="center" valign="center" style="padding: 5px;">
-      <img src="picture_of_team_member" width="180" height="250" style="object-fit: cover;">
-      <br />Sarah W<br>(<a href="picture_of_team_member">sarah email</a>)<br />Machine Learning/AI<br>
+      <img src="https://github.com/htmw/2025Su-NY4/blob/main/Headshots/Sarah_Headshot.jpeg" width="180" height="250" style="object-fit: cover;">
+      <br />Sarah Wierzbicki<br>(<a href="mailto:sw21410n@pace.edu">sw21410n@pace.edu</a>)<br />Machine Learning/AI<br>
     </td>
     <td align="center" valign="center" style="padding: 5px;">
       <img src="picture_of_team_member" width="200" height="250" style="object-fit: cover;">
