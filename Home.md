@@ -23,7 +23,7 @@ Benefits include:​
 
 [Project Description as PDF](https://github.com/htmw/2025Su-NY4/blob/6d2877681f399eefec09d8b69808159623e706ca/Project%20Description/Project_Description.pdf) | <a id="raw-url" href="https://github.com/htmw/2025Su-NY4/blob/6d2877681f399eefec09d8b69808159623e706ca/Project%20Description/Project_Description.docx">Download Project Description as Word Document</a>
 
-<!-- <img src="https://github.com/htmw/2025Su-NY4/blob/main/ResuMind_Image.png" width="650" height="350"> -->
+<!-- <img src="https://github.com/htmw/2025Su-NY4/blob/main/ResuMind Image.png" width="650" height="350"> -->
 
 ***
 
