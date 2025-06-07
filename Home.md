@@ -181,7 +181,7 @@ Description of application function
 ***
 
 ## Sprint 1
-
+<!--
 ### Planning
 
 1. [Watch Sprint 1 Sprint Planning Video](https://www.google.com/) | [Click here to download mp4 file](https://www.google.com/)
@@ -216,9 +216,9 @@ Description of application function
 ### Retrospective
 
 1. [Watch Sprint 1 Retrospective Video](https://www.google.com/) | [Click here to download mp4 File](https://www.google.com/)
-
+-->
 ***
-
+<!--
 ## Sprint 2
 
 ### Planning
@@ -255,7 +255,7 @@ Description of application function
 ### Retrospective
 
 2. [Watch Sprint 2 Retrospective Video](https://www.google.com/) | [Click here to download mp4 File](https://www.google.com/)
-
+-->
 ***
 
 ## Team Working Agreement
