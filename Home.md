@@ -32,19 +32,19 @@ Benefits include:​
   <tr>
     <td align="center" valign="center" style="padding: 5px;">
       <img src="https://github.com/htmw/2025Su-NY4/blob/main/Headshots/Erics_Professional_Headshot.png?raw=true" width="200" height="250" style="object-fit: cover;">
-      <br />Eric Lantz<br>(<a href="mailto:el60794n@pace.edu">el60794n@pace.edu </a>)<br />Role<br>
+      <br />Eric Lantz<br>(<a href="mailto:el60794n@pace.edu">el60794n@pace.edu </a>)<br />Frontend/Backend<br>
     </td> 
     <td align="center" valign="center" style="padding: 5px;">
       <img src="https://github.com/htmw/2025Su-NY4/blob/main/Headshots/Anika_head_shot.png?raw=true" width="200" height="150" style="object-fit: cover;">
-      <br />Anika Bushra<br>(<a href="mailto:ab45375n@pace.edu">ab45375n@pace.edu</a>)<br />Role<br>
+      <br />Anika Bushra<br>(<a href="mailto:ab45375n@pace.edu">ab45375n@pace.edu</a>)<br />Frontend<br>
     </td>
     <td align="center" valign="center" style="padding: 5px;">
       <img src="picture_of_team_member" width="180" height="250" style="object-fit: cover;">
-      <br />Sarah W<br>(<a href="picture_of_team_member">sarah email</a>)<br />Role<br>
+      <br />Sarah W<br>(<a href="picture_of_team_member">sarah email</a>)<br />Machine Learning/AI<br>
     </td>
     <td align="center" valign="center" style="padding: 5px;">
       <img src="picture_of_team_member" width="200" height="250" style="object-fit: cover;">
-      <br />Joseph<br>(<a href="mailto:joeemail@pace.edu">joe email</a>)<br />Role<br>
+      <br />Joseph<br>(<a href="mailto:joeemail@pace.edu">joe email</a>)<br />Backend/Database Management<br>
     </td>
   </tr>
   <tr>
