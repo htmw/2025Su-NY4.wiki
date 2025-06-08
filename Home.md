@@ -91,11 +91,21 @@ Benefits include:​
       <img src="https://github.com/htmw/2025Su-NY4/blob/main/Technology-Icons/express-logo.png" title="Express.js" alt="Express.js" height="70"/>
       <br />Express.js
     </td>
+  </tr>
+<tr>
 <td align="center" valign="center">
       <img src="https://github.com/htmw/2025Su-NY4/blob/main/Technology-Icons/spacey-logo.jpg" title="Spacey" alt="Spacey" height="70"/>
       <br />SpaCy
     </td>
-  </tr>
+    <td align="center" valign="center">
+      <img src="https://github.com/htmw/2025Su-NY4/blob/main/Technology-Icons/tensorflow-logo.jpg" title="Tensorflow" alt="Tensorflow" height="70"/>
+      <br />Tensorflow
+    </td>
+   <td align="center" valign="center">
+      <img src="https://github.com/htmw/2025Su-NY4/blob/main/Technology-Icons/scikit-learn-logo.png" title="Scikit Learn" alt="Scikit Learn" height="70"/>
+      <br />Scikit Learn
+    </td>
+</tr>
 </table>
 
 ## Algorithms
@@ -124,9 +134,19 @@ Benefits include:​
       <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/github.jpg" title="GitHub" alt="GitHub" height="70" />
       <br />GitHub
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="center">
       <img src="https://github.com/htmw/2025Su-NY4/blob/main/Technology-Icons/jira-logo.webp" title="Jira" alt="Jira" height="70" />
       <br />Jira
+    </td>
+    <td align="center" valign="center">
+      <img src="https://github.com/htmw/2025Su-NY4/blob/main/Technology-Icons/whatsapp-logo.webp" title="Whatsapp" alt="Whatsapp" height="70"/>
+      <br />Whatsapp
+    </td>
+    <td align="center" valign="center">
+      <img src="https://github.com/htmw/2025Su-NY4/blob/main/Technology-Icons/MS-Teams-Logo.png" title="MS Teams" alt="MS Teams" height="70" />
+      <br />MS Teams
     </td>
   </tr>
 </table>
