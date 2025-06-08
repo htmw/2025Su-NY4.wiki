@@ -60,12 +60,13 @@ Benefits include:​
 ***
 
 # Languages and Tools
+<!-- 
 ## Components
-<!-- * > Player Status Manager
+* > Player Status Manager
 * > Game Status Manager
 * > AI LLM Manager
-* > Prompt Generation Manager  -->
-
+* > Prompt Generation Manager
+-->
 ## Programming Languages and Frameworks
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
@@ -148,7 +149,7 @@ Benefits include:​
 </table>
 
 ***
-
+<!--
 <h1>Diagrams</h1>
 
 <h3><a href="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Diagrams/Architecture_Diagram.png" target="_blank">Architecture Diagram</a></h3>
@@ -187,6 +188,7 @@ Description of application function
  [View User Stories and Acceptance Criteria Spreadsheet as PDF](https://www.google.com/) | [Download Product Backlog as Excel Workbook](https://www.google.com/)
 
 ***
+-->
 
 ## Sprint 0
 
