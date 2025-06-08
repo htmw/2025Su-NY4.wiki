@@ -82,26 +82,18 @@ Benefits include:​
 
 ## Algorithms
 ## Databases
-<!-- <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
+<table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td align="center" valign="center">
       <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/mongo.png" title="MongoDB" alt="Firebase" height="70"/>
       <br />MongoDB
     </td>
-    <td align="center" valign="center">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/s3.png" title="Express" alt="Express" height="70"/>
-      <br />Amazon S3 
-    </td>
   </tr>
-</table> -->
+</table>
 
 ## Tools
-<!-- <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
+<table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="center">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/slack.png" height="70"/>
-      <br />Slack
-    </td> 
     <td align="center" valign="center">
       <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/vscode.png" title="VSCode" alt="VSCode" height="70"/>
       <br />VSCode
@@ -114,12 +106,8 @@ Benefits include:​
       <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/jira.png" title="Jira" alt="Jira" height="70" />
       <br />Jira
     </td>
-    <td align="center" valign="center">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/figma.jpg" title="Figma" alt="Figma" height="70" />
-      <br />Figma
-    </td>
   </tr>
-</table> -->
+</table>
 
 ***
 
