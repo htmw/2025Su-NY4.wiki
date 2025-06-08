@@ -74,7 +74,7 @@ Benefits include:​
       <br />JavaScript
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2025Su-NY4/blob/main/Technology-Icons/React-logo.png" title="React" alt="React" height="70"/>
+      <img src="https://github.com/htmw/2025Su-NY4/blob/main/Technology-Icons/react-logo.png" title="React" alt="React" height="70"/>
       <br />React
     </td>
   </tr>
