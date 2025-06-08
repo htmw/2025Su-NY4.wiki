@@ -145,6 +145,10 @@ Benefits include:​
       <img src="https://github.com/htmw/2025Su-NY4/blob/main/Technology-Icons/MS-Teams-Logo.png" title="MS Teams" alt="MS Teams" height="70" />
       <br />MS Teams
     </td>
+    <td align="center" valign="center">
+      <img src="https://github.com/htmw/2025Su-NY4/blob/main/Technology-Icons/amazon-ec2-logo.png" title="Amazon EC2" alt="Amazon EC2" height="70" />
+      <br />Amazon EC2
+    </td>
   </tr>
 </table>
 
