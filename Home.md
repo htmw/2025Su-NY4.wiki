@@ -69,6 +69,10 @@ Benefits include:​
 ## Programming Languages and Frameworks
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
+<td align="center" valign="center">
+      <img src="https://github.com/htmw/2025Su-NY4/blob/main/Technology-Icons/python-logo-png.png" title="Python" alt="Python" height="70"/>
+      <br />Python
+    </td>
     <td align="center" valign="center">
       <img src="https://github.com/htmw/2025Su-NY4/blob/main/Technology-Icons/JavaScript-logo.png" title="JS" alt="JS" height="70"/>
       <br />JavaScript
@@ -81,6 +85,15 @@ Benefits include:​
     <td align="center" valign="center">
       <img src="https://github.com/htmw/2025Su-NY4/blob/main/Technology-Icons/node-js-logo.png" title="Node.js" alt="Node.js" height="70"/>
       <br />Node.js
+    </td>
+    </td>
+<td align="center" valign="center">
+      <img src="https://github.com/htmw/2025Su-NY4/blob/main/Technology-Icons/express-logo.png" title="Express.js" alt="Express.js" height="70"/>
+      <br />Express.js
+    </td>
+<td align="center" valign="center">
+      <img src="https://github.com/htmw/2025Su-NY4/blob/main/Technology-Icons/spacey-logo.jpg" title="Spacey" alt="Spacey" height="70"/>
+      <br />SpaCy
     </td>
   </tr>
 </table>
