@@ -104,7 +104,7 @@ Benefits include:​
       <br />Google Colab
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2025Su-NY4/blob/main/Technology-Icons/vscode-logo.jpg" title="VSCode" alt="VSCode" height="70"/>
+      <img src="https://github.com/htmw/2025Su-NY4/blob/main/Technology-Icons/vscode-logo.png" title="VSCode" alt="VSCode" height="70"/>
       <br />VSCode
     </td>
     <td align="center" valign="center">
