@@ -104,15 +104,15 @@ Benefits include:​
       <br />Google Colab
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/vscode.png" title="VSCode" alt="VSCode" height="70"/>
+      <img src="https://github.com/htmw/2025Su-NY4/blob/main/Technology-Icons/vscode-logo.jpg" title="VSCode" alt="VSCode" height="70"/>
       <br />VSCode
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/github.jpg" title="VSCode" alt="GitHub" height="70" />
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/github.jpg" title="GitHub" alt="GitHub" height="70" />
       <br />GitHub
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/jira.png" title="Jira" alt="Jira" height="70" />
+      <img src="https://github.com/htmw/2025Su-NY4/blob/main/Technology-Icons/jira-logo.webp" title="Jira" alt="Jira" height="70" />
       <br />Jira
     </td>
   </tr>
