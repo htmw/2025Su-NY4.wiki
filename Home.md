@@ -67,7 +67,7 @@ Benefits include:​
 * > Prompt Generation Manager  -->
 
 ## Programming Languages and Frameworks
-<!-- <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
+<table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td align="center" valign="center">
       <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/js.png" title="JS" alt="JS" height="70"/>
@@ -78,7 +78,7 @@ Benefits include:​
       <br />React
     </td>
   </tr>
-</table> -->
+</table>
 
 ## Algorithms
 ## Databases
