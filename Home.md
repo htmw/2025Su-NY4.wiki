@@ -259,7 +259,7 @@ Description of application function
 ***
 
 ## Team Working Agreement
-[Team Working Agreement as PDF](https://github.com/htmw/2025Su-NY4/blob/main/](https://github.com/htmw/2025Su-NY4/blob/main/%3CPATH%3E)NY4 Team Working Agreement.pdf)
+[Team Working Agreement as PDF](https://github.com/htmw/2025Su-NY4/blob/16faa0786551ca703952f93ffb723abb0445e264/NY4_Team_Working_Agreement.pdf)
 
 ***
 
