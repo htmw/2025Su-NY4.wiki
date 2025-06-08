@@ -91,8 +91,6 @@ Benefits include:​
       <img src="https://github.com/htmw/2025Su-NY4/blob/main/Technology-Icons/express-logo.png" title="Express.js" alt="Express.js" height="70"/>
       <br />Express.js
     </td>
-  </tr>
-<tr>
 <td align="center" valign="center">
       <img src="https://github.com/htmw/2025Su-NY4/blob/main/Technology-Icons/spacey-logo.jpg" title="Spacey" alt="Spacey" height="70"/>
       <br />SpaCy
@@ -134,8 +132,6 @@ Benefits include:​
       <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/github.jpg" title="GitHub" alt="GitHub" height="70" />
       <br />GitHub
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="center">
       <img src="https://github.com/htmw/2025Su-NY4/blob/main/Technology-Icons/jira-logo.webp" title="Jira" alt="Jira" height="70" />
       <br />Jira
