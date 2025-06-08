@@ -77,6 +77,11 @@ Benefits include:​
       <img src="https://github.com/htmw/2025Su-NY4/blob/main/Technology-Icons/react-logo.png" title="React" alt="React" height="70"/>
       <br />React
     </td>
+    </td>
+    <td align="center" valign="center">
+      <img src="https://github.com/htmw/2025Su-NY4/blob/main/Technology-Icons/node-js-logo.png" title="Node.js" alt="Node.js" height="70"/>
+      <br />Node.js
+    </td>
   </tr>
 </table>
 
