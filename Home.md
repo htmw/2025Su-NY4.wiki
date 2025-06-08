@@ -182,13 +182,13 @@ Description of application function
 </h3>
 
 ***
-
+-->
 # CS691 - Summer 2025 Deliverables
 
-<img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/Designs/sprint-plan.png" width="650" height="350" >
+<!-- <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/Designs/sprint-plan.png" width="650" height="350" > -->
 
 ***
-
+<!--
 # Product User Stories and Acceptance Criteria
  [View User Stories and Acceptance Criteria Spreadsheet as PDF](https://www.google.com/) | [Download Product Backlog as Excel Workbook](https://www.google.com/)
 -->
