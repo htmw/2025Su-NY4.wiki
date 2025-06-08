@@ -94,6 +94,10 @@ Benefits include:​
 ## Tools
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
+<td align="center" valign="center">
+      <img src="https://github.com/htmw/2025Su-NY4/blob/main/%3CPATH%3ETechnology-Icons/Google-Colab-logo.jpg" title="Google Colab" alt="Google Colab" height="70"/>
+      <br />Google Colab
+    </td>
     <td align="center" valign="center">
       <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/vscode.png" title="VSCode" alt="VSCode" height="70"/>
       <br />VSCode
