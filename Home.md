@@ -148,8 +148,9 @@ Benefits include:​
   </tr>
 </table>
 
-***
 <!--
+***
+
 <h1>Diagrams</h1>
 
 <h3><a href="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Diagrams/Architecture_Diagram.png" target="_blank">Architecture Diagram</a></h3>
@@ -180,7 +181,7 @@ Description of application function
 
 # CS691 - Summer 2025 Deliverables
 
-<!-- <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/Designs/sprint-plan.png" width="650" height="350" > -->
+<img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/Designs/sprint-plan.png" width="650" height="350" >
 
 ***
 
