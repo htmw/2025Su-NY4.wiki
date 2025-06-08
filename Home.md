@@ -152,8 +152,9 @@ Benefits include:​
   </tr>
 </table>
 
-<!--
+
 ***
+<!--
 
 <h1>Diagrams</h1>
 
