@@ -55,7 +55,7 @@ Benefits include:​
 <!--
 # Project Design
 ## Brainstorming Design
-<img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/Designs/brainstorm.png" width="650" height="350"> -->
+<img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/Designs/brainstorm.png" width="650" height="350">
 
 ***
 -->
