@@ -187,9 +187,9 @@ Description of application function
 
 # Product User Stories and Acceptance Criteria
  [View User Stories and Acceptance Criteria Spreadsheet as PDF](https://www.google.com/) | [Download Product Backlog as Excel Workbook](https://www.google.com/)
+-->
 
 ***
--->
 
 ## Sprint 0
 
@@ -208,9 +208,9 @@ Description of application function
 1. [Watch Sprint 0 Retrospective Video](https://www.google.com/) | [Click here to download mp4 File](https://www.google.com/)
 
 ***
-
-## Sprint 1
 <!--
+## Sprint 1
+
 ### Planning
 
 1. [Watch Sprint 1 Sprint Planning Video](https://www.google.com/) | [Click here to download mp4 file](https://www.google.com/)
@@ -245,11 +245,11 @@ Description of application function
 ### Retrospective
 
 1. [Watch Sprint 1 Retrospective Video](https://www.google.com/) | [Click here to download mp4 File](https://www.google.com/)
--->
+
 ***
 
 ## Sprint 2
-<!--
+
 ### Planning
 
 2. [Watch Sprint 2 Sprint Planning Video](https://www.google.com/) | [Click here to download mp4 file](https://www.google.com/)
@@ -284,8 +284,9 @@ Description of application function
 ### Retrospective
 
 2. [Watch Sprint 2 Retrospective Video](https://www.google.com/) | [Click here to download mp4 File](https://www.google.com/)
--->
+
 ***
+-->
 
 ## Team Working Agreement
 [Team Working Agreement as PDF](https://github.com/htmw/2025Su-NY4/blob/16faa0786551ca703952f93ffb723abb0445e264/NY4_Team_Working_Agreement.pdf)
