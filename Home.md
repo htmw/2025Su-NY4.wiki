@@ -209,7 +209,7 @@ Description of application function
 
 ### Completed Tasks
 
-0. [Completed Tasks](https://www.google.com/)
+0. [Completed Tasks](https://github.com/htmw/2025Su-NY4/blob/f1f263766c2e53e3a3093294d49fe9aaef819ae0/Sprint%200/Sprint_0_Completed_Tasks.png)
 
 ### Retrospective
 
