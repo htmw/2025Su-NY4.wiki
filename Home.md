@@ -213,7 +213,7 @@ Description of application function
 
 ### Retrospective
 
-1. [Watch Sprint 0 Retrospective Video](https://www.google.com/) | [Click here to download mp4 File](https://www.google.com/)
+1. [Watch Sprint 0 Retrospective Video](https://www.youtube.com/watch?v=fWPUGguhiDc/) | [Click here to download mp4 File](https://www.google.com/)
 
 ***
 <!--
@@ -291,7 +291,7 @@ Description of application function
 
 ### Retrospective
 
-2. [Watch Sprint 2 Retrospective Video](https://www.youtube.com/watch?v=fWPUGguhiDc) | [Click here to download mp4 File](https://www.google.com/)
+2. [Watch Sprint 2 Retrospective Video](https://www.google.com/) | [Click here to download mp4 File](https://www.google.com/)
 
 ***
 -->
