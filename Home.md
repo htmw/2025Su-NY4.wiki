@@ -43,7 +43,7 @@ Benefits include:​
       <br />Sarah Wierzbicki<br>(<a href="mailto:sw21410n@pace.edu">sw21410n@pace.edu</a>)<br />Machine Learning/AI<br>
     </td>
     <td align="center" valign="center" style="padding: 5px;">
-      <img src="https://github.com/htmw/2025Su-NY4/blob/main/Headshots/Joe_Headshot.png)" width="200" height="250" style="object-fit: cover;">
+      <img src="https://github.com/htmw/2025Su-NY4/blob/main/Headshots/Joe_Headshot.jpeg)" width="200" height="250" style="object-fit: cover;">
       <br />Joseph Indriolo<br>(<a href="mailto:ji66549p@pace.edu">ji66549p@pace.edu</a>)<br />Backend/Database Management<br>
     </td>
   </tr>
