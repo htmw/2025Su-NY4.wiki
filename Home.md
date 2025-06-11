@@ -204,7 +204,7 @@ Description of application function
 ### Presentations
 
 0. [Watch Sprint 0 Presentation Video](https://www.google.com/) | [Click here to download mp4 File](https://github.com/htmw/2025Su-NY4/blob/9d3988a96beb9327125e250e6550836415a51ea9/Sprint%200/Sprint_0_Retrospective.mp4/)
-<br />0a. [View Sprint 0 Presentation Slides as PDF](https://www.google.com/)
+<br />0a. [View Sprint 0 Presentation Slides as PDF](https://github.com/htmw/2025Su-NY4/blob/5e6801714908b99709f2e02c47ce7fffb28d6d64/Sprint%200/Sprint_0_Presentation-PDF_Slides.pdf)
 <br />0b. [Download Sprint 0 Presentation Slides as PowerPoint](https://www.google.com/)
 
 ### Completed Tasks
