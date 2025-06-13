@@ -221,7 +221,7 @@ Description of application function
 
 ### Planning
 
-1. [Watch Sprint 1 Sprint Planning Video](https://www.youtube.com/watch?v=fkhuYDz3YzU) | [Click here to download mp4 file](https://www.google.com/)
+1. [Watch Sprint 1 Sprint Planning Video](https://www.youtube.com/watch?v=fkhuYDz3YzU) | [Click here to download mp4 file](https://github.com/htmw/2025Su-NY4/blob/d3df7f08097e0d9f77dec487eeddebaec3125f2c/Sprint_1/Sprint_1_Planning-Compressed.mp4/)
 
 ### Presentations (Sprint Reviews)
 
