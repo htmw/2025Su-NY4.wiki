@@ -106,6 +106,10 @@ Benefits include:​
       <img src="https://github.com/htmw/2025Su-NY4/blob/main/Technology-Icons/mongodb-logo.webp" title="MongoDB" alt="MongoDB" height="70"/>
       <br />MongoDB
     </td>
+    <td align="center" valign="center">
+      <img src="https://github.com/htmw/2025Su-NY4/blob/main/Technology-Icons/flask-logo.png" title="Flask" alt="Flask" height="70"/>
+      <br />Flask
+    </td>
   </tr>
 </table>
 
