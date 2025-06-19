@@ -83,16 +83,6 @@ Benefits include:​
       <img src="https://github.com/htmw/2025Su-NY4/blob/main/Technology-Icons/react-logo.png" title="React" alt="React" height="70"/>
       <br />React
     </td>
-    </td>
-    <td align="center" valign="center">
-      <img src="https://github.com/htmw/2025Su-NY4/blob/main/Technology-Icons/node-js-logo.png" title="Node.js" alt="Node.js" height="70"/>
-      <br />Node.js
-    </td>
-    </td>
-<td align="center" valign="center">
-      <img src="https://github.com/htmw/2025Su-NY4/blob/main/Technology-Icons/express-logo.png" title="Express.js" alt="Express.js" height="70"/>
-      <br />Express.js
-    </td>
 <td align="center" valign="center">
       <img src="https://github.com/htmw/2025Su-NY4/blob/main/Technology-Icons/spacey-logo.jpg" title="Spacey" alt="Spacey" height="70"/>
       <br />SpaCy
