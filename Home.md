@@ -236,7 +236,7 @@ Description of application function
 ### Prototype and Source Code
 
 &nbsp;&nbsp;&nbsp;&nbsp;1a. [Link to Prototype](https://www.google.com/)<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;1b. [Sprint 1 Front-End Source Code](https://www.google.com/)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;1b. [Sprint 1 Front-End Source Code](https://github.com/htmw/2025Su-NY4/tree/main/frontend/resumind)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;1c. [Sprint 1 Back-End Source Code](https://www.google.com/)
 
 ### Sprint Burndown Chart and Completed Tasks
