@@ -149,7 +149,6 @@ Benefits include:​
 
 
 ***
-<!--
 
 <h1>Diagrams</h1>
 
@@ -162,7 +161,7 @@ Benefits include:​
 <h3><a href="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Diagrams/Sequence_Diagrams.png" target="_blank">Sequence Diagram</a></h3>
 
 ***
-
+<!--
 # NY4 Final Application Artifacts
 ## Final MVP Demo
 Description of application function
