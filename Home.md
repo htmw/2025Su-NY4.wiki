@@ -88,8 +88,8 @@ Benefits include:​
       <br />SpaCy
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2025Su-NY4/blob/main/Technology-Icons/tensorflow-logo.jpg" title="Tensorflow" alt="Tensorflow" height="70"/>
-      <br />Tensorflow
+      <img src="https://github.com/htmw/2025Su-NY4/blob/main/Technology-Icons/tensorflow-logo.jpg" title="Pytorch" alt="Pytorch" height="70"/>
+      <br />Pytorch
     </td>
    <td align="center" valign="center">
       <img src="https://github.com/htmw/2025Su-NY4/blob/main/Technology-Icons/scikit-learn-logo.png" title="Scikit Learn" alt="Scikit Learn" height="70"/>
