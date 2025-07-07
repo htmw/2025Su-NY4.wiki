@@ -245,7 +245,7 @@ Description of application function
 
 ### Retrospective
 
-1. [Watch Sprint 1 Retrospective Video](https://www.google.com/) | [Click here to download mp4 File](https://www.google.com/)
+1. [Watch Sprint 1 Retrospective Video](https://youtu.be/ers-45oWBHg) | [Click here to download mp4 File](https://www.google.com/)
 
 ***
 <!--
