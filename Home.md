@@ -239,7 +239,7 @@ Description of application function
 ### Sprint Burndown Chart and Completed Tasks
 
 &nbsp;&nbsp;&nbsp;&nbsp;1a. [Sprint 1 Burndown Chart](https://github.com/htmw/2025Su-NY4/blob/main/Sprint_1/Spring_1_Burndown.png)<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;1b. [Completed Tasks](https://www.google.com/)
+&nbsp;&nbsp;&nbsp;&nbsp;1b. [Completed Tasks](https://github.com/htmw/2025Su-NY4/blob/main/Sprint_1/Completed_Tasks_Sprint_1.png)
 
 ### Retrospective
 
