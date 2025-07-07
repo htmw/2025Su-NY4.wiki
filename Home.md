@@ -186,7 +186,7 @@ Description of application function
 -->
 
 # Product User Stories and Acceptance Criteria
- [View User Stories and Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/2025Su-NY4/blob/main/Jira - Full Backlog.pdf) | [Download Product Backlog as Excel Workbook](https://github.com/htmw/2025Su-NY4/blob/main/Jira_Full_Project_Backlog.xlsx)
+ [View User Stories and Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/2025Su-NY4/blob/main/Jira-Full_Backlog.pdf) | [Download Product Backlog as Excel Workbook](https://github.com/htmw/2025Su-NY4/blob/main/Jira_Full_Project_Backlog.xlsx)
 
 ***
 
