@@ -228,11 +228,11 @@ Description of application function
 ### Application Test Cases
 
 &nbsp;&nbsp;&nbsp;&nbsp;1a. [View Sprint 1 Test Cases as PDF](https://github.com/htmw/2025Su-NY4/blob/main/Sprint_1/Test_cases_for_sprint_1.pdf)<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;1b. [Download Sprint 1 User Stories and Test Cases a as Excel Workbook]([https://github.com/htmw/2025Su-NY4/blob/main/](https://github.com/htmw/2025Su-NY4/blob/main/%3CPATH%3E)Sprint_1/Sprint_1_Test_Cases.xlsx)
+&nbsp;&nbsp;&nbsp;&nbsp;1b. [Download Sprint 1 User Stories and Test Cases a as Excel Workbook](https://github.com/htmw/2025Su-NY4/blob/main/%3CPATH%3E)Sprint_1/Sprint_1_Test_Cases.xlsx)
 
 ### Prototype and Source Code
 
-&nbsp;&nbsp;&nbsp;&nbsp;1a. [Link to Prototype]([https://github.com/htmw/2025Su-NY4/blob/main/Sprint_1/Sprint_1_Application_Prototype.mp4)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;1a. [Link to Prototype](https://github.com/htmw/2025Su-NY4/blob/main/Sprint_1/Sprint_1_Application_Prototype.mp4)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;1b. [Sprint 1 Front-End Source Code](https://github.com/htmw/2025Su-NY4/tree/main/frontend/resumind)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;1c. [Sprint 1 Back-End Source Code](https://github.com/htmw/2025Su-NY4/tree/Sarah/backend-resumind/)
 
