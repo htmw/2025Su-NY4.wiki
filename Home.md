@@ -232,9 +232,9 @@ Description of application function
 
 ### Prototype and Source Code
 
-&nbsp;&nbsp;&nbsp;&nbsp;1a. [Link to Prototype](https://www.google.com/)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;1a. [Link to Prototype]([https://github.com/htmw/2025Su-NY4/blob/main/](https://github.com/htmw/2025Su-NY4/blob/main/%3CPATH%3E)Sprint_1/Sprint_1_Application_Prototype.mp4)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;1b. [Sprint 1 Front-End Source Code](https://github.com/htmw/2025Su-NY4/tree/main/frontend/resumind)<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;1c. [Sprint 1 Back-End Source Code](https://www.google.com/)
+&nbsp;&nbsp;&nbsp;&nbsp;1c. [Sprint 1 Back-End Source Code](https://github.com/htmw/2025Su-NY4/tree/Sarah/backend-resumind/)
 
 ### Sprint Burndown Chart and Completed Tasks
 
@@ -273,7 +273,7 @@ Description of application function
 
 &nbsp;&nbsp;&nbsp;&nbsp;2a. [Link to Prototype](https://www.google.com/)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;2b. [Sprint 2 Front-End Source Code](https://www.google.com/)<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;2c. [Sprint 2 Back-End Source Code](https://github.com/htmw/2025Su-NY4/tree/Sarah/backend-resumind/)
+&nbsp;&nbsp;&nbsp;&nbsp;2c. [Sprint 2 Back-End Source Code](https://www.google.com/)
 
 ### Sprint Burndown Chart and Completed Tasks
 
