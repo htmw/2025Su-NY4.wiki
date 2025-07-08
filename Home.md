@@ -244,13 +244,13 @@ Description of application function
 1. [Watch Sprint 1 Retrospective Video](https://youtu.be/ers-45oWBHg) | [Click here to download mp4 File](https://github.com/htmw/2025Su-NY4/blob/main/Sprint_1/Sprint_1_Retrospective.mp4)
 
 ***
-<!--
+
 ## Sprint 2
 
 ### Planning
 
 2. [Watch Sprint 2 Sprint Planning Video](https://www.google.com/) | [Click here to download mp4 file](https://www.google.com/)
-
+<!--
 ### Presentations (Sprint Reviews)
 
 2. [Watch Sprint 2 Presentation Video](https://www.google.com/) | [Click here to download mp4 File](https://www.google.com/)
