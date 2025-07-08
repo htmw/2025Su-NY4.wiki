@@ -152,7 +152,7 @@ Benefits include:​
 
 <h1>Diagrams</h1>
 
-<h3><a href="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Diagrams/Architecture_Diagram.png" target="_blank">Architecture Diagram</a></h3>
+<h3><a href="https://github.com/htmw/2025Su-NY4/blob/main/Diagrams/architecture_diagram.jpeg" target="_blank">Architecture Diagram</a></h3>
 
 <h3><a href="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Diagrams/ER_Diagram.png" target="_blank">ER Diagram</a></h3>
 
