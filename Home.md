@@ -154,11 +154,9 @@ Benefits include:​
 
 <h3><a href="https://github.com/htmw/2025Su-NY4/blob/main/Diagrams/architecture_diagram.jpeg" target="_blank">Architecture Diagram</a></h3>
 
-<h3><a href="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Diagrams/ER_Diagram.png" target="_blank">ER Diagram</a></h3>
+<h3><a href="https://github.com/htmw/2025Su-NY4/blob/main/Diagrams/context_diagram.jpeg" target="_blank">Context Diagram</a></h3>
 
-<h3><a href="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Diagrams/Context_Diagram.png" target="_blank">Context Diagram</a></h3>
-
-<h3><a href="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Diagrams/Sequence_Diagrams.png" target="_blank">Sequence Diagram</a></h3>
+<h3><a href="https://github.com/htmw/2025Su-NY4/blob/main/Diagrams/sequence_diagram.jpeg" target="_blank">Sequence Diagram</a></h3>
 
 ***
 <!--
