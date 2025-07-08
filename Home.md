@@ -249,7 +249,7 @@ Description of application function
 
 ### Planning
 
-2. [Watch Sprint 2 Sprint Planning Video](https://youtu.be/0Ldh_vK0ONc) | [Click here to download mp4 file](https://www.google.com/)
+2. [Watch Sprint 2 Sprint Planning Video](https://youtu.be/0Ldh_vK0ONc) | [Click here to download mp4 file](https://github.com/htmw/2025Su-NY4/blob/main/Sprint_2/Sprint_2_Planning.mp4)
 <!--
 ### Presentations (Sprint Reviews)
 
