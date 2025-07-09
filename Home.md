@@ -216,7 +216,7 @@ Description of application function
 
 1. [Watch Sprint 1 Presentation Video](https://youtu.be/HdiABFOyD-Y) | [Click here to download mp4 File](https://github.com/htmw/2025Su-NY4/blob/main/Sprint_1/Sprint_1_PowerPoint_Presentation.mp4)
 <br />1a. [View Sprint 1 Presentation Slides as PDF](https://github.com/htmw/2025Su-NY4/blob/main/Sprint_1/Sprint_1_Presentation_PDF.pdf)
-<br />1b. [Download Sprint 1 Presentation Slides as PowerPoint](https://www.google.com/)
+<br />1b. [Download Sprint 1 Presentation Slides as PowerPoint](https://github.com/htmw/2025Su-NY4/blob/main/Sprint_1/Sprint_1_Presentation_PPTX.pptx)
 
 ### User Stories and Acceptance Criteria Sprintwise
 
