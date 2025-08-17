@@ -171,7 +171,7 @@ Description of application function
 <a href="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Manuals/API_DOC.xlsx" target="_blank">API Documentation</a>
 </h3>
 <h3>
-<a href="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Manuals/Technical_Paper.pdf" target="_blank">Technical Paper</a>
+<a href="https://github.com/htmw/2025Su-NY4/blob/main/Sprint_2/ResuMind_Technical_Paper.pdf" target="_blank">Technical Paper</a>
 </h3>
 
 ***
@@ -283,7 +283,6 @@ Description of application function
 2. [Watch Sprint 2 Retrospective Video](https://www.google.com/) | [Click here to download mp4 File](https://www.google.com/)
 
 ***
--->
 
 ## Team Working Agreement
 [Team Working Agreement as PDF](https://github.com/htmw/2025Su-NY4/blob/16faa0786551ca703952f93ffb723abb0445e264/NY4_Team_Working_Agreement.pdf)
