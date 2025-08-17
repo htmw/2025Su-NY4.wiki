@@ -184,7 +184,7 @@ Description of application function
 -->
 
 # Product Backlog
- [View Product Backlog Spreadsheet as PDF](https://github.com/htmw/2025Su-NY4/blob/main/Jira-Full_Backlog.pdf) | [Download Product Backlog as Excel Workbook](https://github.com/htmw/2025Su-NY4/blob/main/Sprint_2/Product_Backlog.xlsx)
+ [View Product Backlog Spreadsheet as PDF](https://github.com/htmw/2025Su-NY4/blob/main/Sprint_2/Product_Backlog_PDF.pdf) | [Download Product Backlog as Excel Workbook](https://github.com/htmw/2025Su-NY4/blob/main/Sprint_2/Product_Backlog.xlsx)
 
 ***
 
