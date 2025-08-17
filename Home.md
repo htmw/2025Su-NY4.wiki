@@ -259,8 +259,8 @@ Description of application function
 
 ### User Stories and Acceptance Criteria Sprintwise
 
-&nbsp;&nbsp;&nbsp;&nbsp;2a. [View Sprint 2 User Stories and Acceptance Criteria Spreadsheet as PDF](https://www.google.com/)<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;2b. [Download Sprint 2 User Stories and Acceptance Criteria as Excel Workbook](https://www.google.com/)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;2a. [View Sprint 2 User Stories and Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/2025Su-NY4/blob/main/Sprint_2/Sprint_2_User_Stories_PDF.pdf)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;2b. [Download Sprint 2 User Stories and Acceptance Criteria as Excel Workbook](https://github.com/htmw/2025Su-NY4/blob/main/Sprint_2/Sprint_2_User_Stories.xsls)<br/>
 
 ### Application Test Cases
 
