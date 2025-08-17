@@ -165,7 +165,7 @@ Benefits include:​
 Description of application function
 
 ## Application Manuals
-<h3><a href="https://github.com/htmw/2025Su-NY4/blob/main/%3CPATH%3E)Sprint_2/ResuMind_User_Manual.docx" target="_blank">User Manual</a></h3>
+<h3><a href="https://github.com/htmw/2025Su-NY4/blob/main/Sprint_2/ResuMind_User_Manual.docx" target="_blank">User Manual</a></h3>
 <h3><a href="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Manuals/2025S-Codesaurus_User_Deploy_Manual.pdf" target="_blank">Deployment Manual</a></h3>
 <h3>
 <a href="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Manuals/API_DOC.xlsx" target="_blank">API Documentation</a>
