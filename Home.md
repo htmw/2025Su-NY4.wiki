@@ -275,7 +275,7 @@ Description of application function
 
 ### Sprint Burndown Chart and Completed Tasks
 
-&nbsp;&nbsp;&nbsp;&nbsp;2a. [Sprint 2 Burndown Chart](https://www.google.com/)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;2a. [Sprint 2 Burndown Chart](https://github.com/htmw/2025Su-NY4/blob/main/Sprint_2/Sprint_2_Burndown.png)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;2b. [Completed Tasks](https://www.google.com/)
 
 ### Retrospective
