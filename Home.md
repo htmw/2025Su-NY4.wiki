@@ -175,7 +175,7 @@ Description of application function
 </h3>
 
 ***
--->
+
 # CS691 - Summer 2025 Deliverables
 
 <!-- <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/Designs/sprint-plan.png" width="650" height="350" > 
