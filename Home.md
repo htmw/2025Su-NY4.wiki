@@ -246,7 +246,7 @@ Benefits include:​
 
 ### Presentations (Sprint Reviews)
 
-2. [Watch Sprint 2 Presentation Video](https://www.youtube.com/watch?v=ca9L-rC3yJg) | [Click here to download mp4 File](https://www.google.com/)
+2. [Watch Sprint 2 Presentation Video](https://www.youtube.com/watch?v=ca9L-rC3yJg) | [Click here to download mp4 File](https://github.com/htmw/2025Su-NY4/blob/main/Sprint_2/Sprint_2_Final_Presentation.mp4)
 <br />2a. [View Sprint 2 Presentation Slides as PDF](https://www.google.com/)
 <br />2b. [Download Sprint 2 Presentation Slides as PowerPoint](https://www.google.com/)
 
