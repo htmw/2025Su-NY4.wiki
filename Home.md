@@ -166,7 +166,7 @@ Benefits include:​
 <h3><a href="https://github.com/htmw/2025Su-NY4/blob/main/Sprint_2/ResuMind_User_Manual.docx" target="_blank">User Manual</a></h3>
 <h3><a href="https://github.com/htmw/2025Su-NY4/blob/main/Sprint_2/ResuMind_Deployment_Manual.docx" target="_blank">Deployment Manual</a></h3>
 <h3>
-<a href="https://github.com/htmw/2025Su-NY4/blob/main/Sprint_2/ResuMind_Technical_Paper.pdf" target="_blank">Technical Paper</a>
+<a href="https://github.com/htmw/2025Su-NY4/blob/main/Sprint_2/ResuMind_Technical_Paper.docx" target="_blank">Technical Paper</a>
 </h3>
 
 ***
