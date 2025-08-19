@@ -161,8 +161,6 @@ Benefits include:​
 ***
 
 # NY4 Final Application Artifacts
-## Final MVP Demo
-Description of application function
 
 ## Application Manuals
 <h3><a href="https://github.com/htmw/2025Su-NY4/blob/main/Sprint_2/ResuMind_User_Manual.docx" target="_blank">User Manual</a></h3>
@@ -177,11 +175,6 @@ Description of application function
 ***
 
 # CS691 - Summer 2025 Deliverables
-
-<!-- <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/Designs/sprint-plan.png" width="650" height="350" > 
-
-***
--->
 
 # Product Backlog
  [View Product Backlog Spreadsheet as PDF](https://github.com/htmw/2025Su-NY4/blob/main/Sprint_2/Product_Backlog_PDF.pdf) | [Download Product Backlog as Excel Workbook](https://github.com/htmw/2025Su-NY4/blob/main/Sprint_2/Product_Backlog.xlsx)
@@ -253,7 +246,7 @@ Description of application function
 
 ### Presentations (Sprint Reviews)
 
-2. [Watch Sprint 2 Presentation Video](https://www.google.com/) | [Click here to download mp4 File](https://www.google.com/)
+2. [Watch Sprint 2 Presentation Video](https://www.youtube.com/watch?v=ca9L-rC3yJg) | [Click here to download mp4 File](https://www.google.com/)
 <br />2a. [View Sprint 2 Presentation Slides as PDF](https://www.google.com/)
 <br />2b. [Download Sprint 2 Presentation Slides as PowerPoint](https://www.google.com/)
 
@@ -280,7 +273,7 @@ Description of application function
 
 ### Retrospective
 
-2. [Watch Sprint 2 Retrospective Video](https://www.google.com/) | [Click here to download mp4 File](https://www.google.com/)
+2. [Watch Sprint 2 Retrospective Video](https://www.youtube.com/watch?v=OflzlJeb6RA) | [Click here to download mp4 File](https://www.google.com/)
 
 ***
 
