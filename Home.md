@@ -166,9 +166,6 @@ Benefits include:​
 <h3><a href="https://github.com/htmw/2025Su-NY4/blob/main/Sprint_2/ResuMind_User_Manual.docx" target="_blank">User Manual</a></h3>
 <h3><a href="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Manuals/2025S-Codesaurus_User_Deploy_Manual.pdf" target="_blank">Deployment Manual</a></h3>
 <h3>
-<a href="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Manuals/API_DOC.xlsx" target="_blank">API Documentation</a>
-</h3>
-<h3>
 <a href="https://github.com/htmw/2025Su-NY4/blob/main/Sprint_2/ResuMind_Technical_Paper.pdf" target="_blank">Technical Paper</a>
 </h3>
 
@@ -257,8 +254,8 @@ Benefits include:​
 
 ### Application Test Cases
 
-&nbsp;&nbsp;&nbsp;&nbsp;2a. [View Sprint 2 Test Cases as PDF](https://www.google.com/)<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;2b. [Download Sprint 2 Test Cases a as Excel Workbook](https://www.google.com/)
+&nbsp;&nbsp;&nbsp;&nbsp;2a. [View Sprint 2 Test Cases as PDF](https://github.com/htmw/2025Su-NY4/blob/main/Sprint_2/Sprint_2_Test%20Cases_PDF.pdf)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;2b. [Download Sprint 2 Test Cases a as Excel Workbook](https://github.com/htmw/2025Su-NY4/blob/main/Sprint_2/Sprint_2_Test_Cases.xlsx)
 
 ### Prototype and Source Code
 
