@@ -273,7 +273,7 @@ Benefits include:​
 
 ### Retrospective
 
-2. [Watch Sprint 2 Retrospective Video](https://www.youtube.com/watch?v=OflzlJeb6RA) | [Click here to download mp4 File](https://www.google.com/)
+2. [Watch Sprint 2 Retrospective Video](https://www.youtube.com/watch?v=OflzlJeb6RA) | [Click here to download mp4 File](https://github.com/htmw/2025Su-NY4/blob/main/Sprint_2/Sprint_2_Retrospective.mp4)
 
 ***
 
