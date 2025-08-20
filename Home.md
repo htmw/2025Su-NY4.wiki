@@ -168,6 +168,10 @@ Benefits include:​
 <h3>
 <a href="https://github.com/htmw/2025Su-NY4/blob/main/Sprint_2/ResuMind_Technical_Paper.docx" target="_blank">Technical Paper</a>
 </h3>
+<h3>
+<a href="https://github.com/htmw/2025Su-NY4/blob/main/Sprint_2/API_doc.xlsx" target="_blank">API Documentation</a>
+</h3>
+
 
 ***
 
